@@ -1,0 +1,55 @@
+Software Subscription Agreement between the Supplier and the Client.
+
+1.1 Subscription Grant
+The Supplier shall provide the Client with access to the hosted platform
+for the subscription term. The Client may use the platform for its
+internal business operations only.
+
+1.2 Fees and Invoicing
+The Client shall pay the subscription fees annually in advance. The
+Supplier must issue each invoice at least thirty days before the renewal
+date, and payment is due within thirty days of the invoice date.
+
+1.3 Late Payment Interest
+If the Client pays an invoice late, the Supplier may charge interest at
+one percent per month on the overdue amount until payment is received.
+
+2.1 Service Availability
+The Supplier shall use reasonable efforts to keep the platform available
+ninety nine percent of each calendar month, excluding scheduled
+maintenance windows announced in advance.
+
+2.2 Support Response Times
+The Supplier must respond to critical support tickets within four
+business hours and to standard tickets within two business days.
+
+2.3 Data Protection
+The Supplier shall encrypt Client data in transit and at rest. The
+Supplier must notify the Client of a confirmed personal data breach
+within seventy two hours of discovery.
+
+3.1 Termination for Convenience
+Either party may terminate this agreement for convenience by giving
+sixty days written notice to the other party.
+
+3.2 Termination for Cause
+Either party may terminate immediately if the other party commits a
+material breach and fails to cure that breach within thirty days of
+written notice describing the breach.
+
+3.3 Effect of Termination
+On termination the Client shall stop using the platform, subject to
+clause 3.4. The Supplier must make Client data available for export for
+thirty days after termination.
+
+3.4 Data Export Format
+Exported Client data shall be provided in CSV and JSON formats through
+the platform export tool at no additional charge.
+
+4.1 Liability Cap
+The Supplier total liability under this agreement shall not exceed the
+fees paid by the Client in the twelve months before the claim arose.
+
+4.2 Confidentiality
+Each party shall keep the other party confidential information secret
+and must not disclose it to third parties except to its own advisers.
